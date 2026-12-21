@@ -14,7 +14,7 @@ export default function TemuEarnPage() {
           </p>
 
           <h1 className="mt-4 text-4xl font-bold md:text-6xl">
-            Flash Drop. Don't Miss Out.
+            Explore Current Temu Deals
           </h1>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-gray-300">
@@ -22,31 +22,11 @@ export default function TemuEarnPage() {
             HnC90Clock.
           </p>
 
-          <div className="mt-8 grid gap-4 sm:grid-cols-2">
-            <div className="rounded-2xl bg-white/10 p-5">
-              <p className="text-sm text-gray-400">Promotion</p>
-              <p className="mt-2 text-2xl font-bold">
-                ₦100,000 Coupon Bundle
-              </p>
-            </div>
-
-            <div className="rounded-2xl bg-white/10 p-5">
-              <p className="text-sm text-gray-400">First App Order</p>
-              <p className="mt-2 text-2xl font-bold">
-                30% OFF
-              </p>
-            </div>
-          </div>
-
-          <div className="mt-8 rounded-2xl bg-white p-5 text-gray-900">
-            <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
-              Temu Code
-            </p>
-
-            <p className="mt-2 text-3xl font-black tracking-widest">
-              ALW546283
-            </p>
-          </div>
+          <p className="mt-6 max-w-2xl leading-7 text-gray-300">
+            Promotions, coupon values, eligibility and delivery terms can change by account,
+            location and campaign. Check the current offer shown by Temu before placing an order.
+            HnC does not set or guarantee third-party prices, discounts or availability.
+          </p>
 
           <a
             href={temuUrl}
