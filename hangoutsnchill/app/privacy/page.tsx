@@ -140,7 +140,43 @@ export default function PrivacyPage() {
 
           <section>
             <h2 className="text-2xl font-semibold text-gray-900">
-              8. Sharing of Information
+              8. Advertising and Google AdSense
+            </h2>
+
+            <p className="mt-3">
+              HangoutsNChill may display advertisements provided by Google AdSense and other
+              advertising partners. These providers may use cookies, device identifiers, or similar
+              technologies to collect information about visits to this and other websites in order
+              to provide, measure, and improve advertising.
+            </p>
+
+            <p className="mt-3">
+              Where applicable, Google may use advertising cookies to serve ads based on a user's
+              visits to this website or other websites. Advertising personalization and cookie
+              choices may depend on the user's location, applicable consent requirements, browser
+              settings, and Google account settings.
+            </p>
+
+            <p className="mt-3">
+              Users can review or manage Google's advertising settings at
+              {" "}
+              <a className="text-blue-700 underline" href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
+                Google Ads Settings
+              </a>
+              . Users can also manage or delete cookies through their browser settings. For more
+              information about how Google uses information from sites or apps that use its
+              services, visit
+              {" "}
+              <a className="text-blue-700 underline" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+                Google's partner-site information
+              </a>
+              .
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-semibold text-gray-900">
+              9. Sharing of Information
             </h2>
 
             <p className="mt-3">
@@ -204,13 +240,12 @@ export default function PrivacyPage() {
 
           <section>
             <h2 className="text-2xl font-semibold text-gray-900">
-              13. Contact Us
+              14. Contact Us
             </h2>
 
             <p className="mt-3">
-              If you have questions about this Privacy Policy or HnC's privacy
-              practices, please contact HangoutsNChill through the contact
-              information provided on the HnC website.
+              If you have questions about this Privacy Policy or HnC's privacy practices, email
+              hangoutsnchill@gmail.com.
             </p>
           </section>
         </div>
