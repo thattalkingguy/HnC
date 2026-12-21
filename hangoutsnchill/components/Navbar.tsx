@@ -35,7 +35,7 @@ export default function Navbar() {
           href="/dashboard/wishlist"
           className="font-medium text-red-500 hover:text-red-600"
         >
-          Γ¥ñ∩╕Å Wishlist ({count})
+          ❤️ Wishlist ({count})
         </Link>
       </div>
 
