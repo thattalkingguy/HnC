@@ -23,7 +23,7 @@ export default function PrivacyPage() {
           </h1>
 
           <p className="mt-3 text-sm text-gray-500">
-            Last updated: October 8, 2026
+            Last updated: December 21, 2026
           </p>
         </div>
 
@@ -190,7 +190,7 @@ export default function PrivacyPage() {
 
           <section>
             <h2 className="text-2xl font-semibold text-gray-900">
-              9. Data Security
+              10. Data Security
             </h2>
 
             <p className="mt-3">
@@ -202,7 +202,7 @@ export default function PrivacyPage() {
 
           <section>
             <h2 className="text-2xl font-semibold text-gray-900">
-              10. Your Choices
+              11. Your Choices
             </h2>
 
             <p className="mt-3">
@@ -215,7 +215,7 @@ export default function PrivacyPage() {
 
           <section>
             <h2 className="text-2xl font-semibold text-gray-900">
-              11. Children's Privacy
+              12. Children's Privacy
             </h2>
 
             <p className="mt-3">
@@ -228,7 +228,7 @@ export default function PrivacyPage() {
 
           <section>
             <h2 className="text-2xl font-semibold text-gray-900">
-              12. Changes to This Policy
+              13. Changes to This Policy
             </h2>
 
             <p className="mt-3">
