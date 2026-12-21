@@ -9,7 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact",
     "/academy",
     "/community",
-    "/creators",
     "/earn",
     "/events",
     "/gift-cards",
