@@ -390,16 +390,40 @@ export default async function EventsPage() {
               </div>
             </div>
           ) : (
-            <div className="rounded-3xl border border-dashed border-white/15 bg-white/[0.03] p-12 text-center">
+            <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-8 text-center md:p-12">
               <div className="text-4xl">🎟️</div>
 
-              <h2 className="mt-5 text-2xl font-bold">
-                Events are loading
+              <p className="mt-5 text-xs font-bold uppercase tracking-[0.3em] text-white/40">
+                HnC event directory
+              </p>
+
+              <h2 className="mt-3 text-2xl font-black md:text-3xl">
+                The next experience starts here.
               </h2>
 
-              <p className="mx-auto mt-3 max-w-lg text-white/50">
-                New experiences are coming to HnC Events.
+              <p className="mx-auto mt-4 max-w-2xl leading-7 text-white/60">
+                There are no public event listings available right now.
+                We are preparing this space for event announcements,
+                useful event details and ticket links. Check back as
+                organisers publish events; we will only display listings
+                that have been submitted and approved.
               </p>
+
+              <div className="mt-8 flex flex-wrap justify-center gap-3">
+                <Link
+                  href="/events/submit"
+                  className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-bold text-black transition hover:bg-white/85"
+                >
+                  Submit an Event →
+                </Link>
+
+                <Link
+                  href="/events/pitch"
+                  className="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10"
+                >
+                  Pitch Your Vibe →
+                </Link>
+              </div>
             </div>
           )}
         </div>
@@ -523,10 +547,50 @@ export default async function EventsPage() {
             ))}
           </div>
         ) : (
-          <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 text-center text-white/50">
-            {featuredEvent
-              ? "More events will appear here as planners publish them."
-              : "No upcoming events yet."}
+          <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 md:p-10">
+            <h3 className="text-xl font-bold text-white">
+              What you can find on HnC Events
+            </h3>
+            <p className="mt-3 max-w-3xl text-sm leading-7 text-white/55">
+              HnC Events is being built to help people discover live
+              experiences and help organisers present their events in one
+              place. Event pages can bring together the announcement,
+              date, venue information, approved media and ticket details
+              where those details are provided by the organiser.
+            </p>
+            <div className="mt-6 grid gap-5 md:grid-cols-3">
+              <div className="rounded-xl border border-white/10 p-5">
+                <h4 className="font-semibold text-white">For attendees</h4>
+                <p className="mt-2 text-sm leading-6 text-white/50">
+                  Review an event's published details and follow its
+                  official ticket link. Confirm important arrangements
+                  with the organiser before making payment.
+                </p>
+              </div>
+              <div className="rounded-xl border border-white/10 p-5">
+                <h4 className="font-semibold text-white">For organisers</h4>
+                <p className="mt-2 text-sm leading-6 text-white/50">
+                  Submit an event for review. Provide accurate dates,
+                  venue information, a description and genuine event
+                  artwork so visitors can make informed plans.
+                </p>
+              </div>
+              <div className="rounded-xl border border-white/10 p-5">
+                <h4 className="font-semibold text-white">Before you book</h4>
+                <p className="mt-2 text-sm leading-6 text-white/50">
+                  Check the event date, location, age restrictions,
+                  refund terms and ticket seller. Do not rely on an
+                  unverified message or payment request.
+                </p>
+              </div>
+            </div>
+            {!featuredEvent && (
+              <p className="mt-6 text-xs leading-5 text-white/35">
+                No event is being advertised in this directory at the
+                moment. HnC does not imply that tickets are on sale until
+                an event listing provides a confirmed ticket option.
+              </p>
+            )}
           </div>
         )}
       </section>
