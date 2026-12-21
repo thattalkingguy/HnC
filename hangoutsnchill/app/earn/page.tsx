@@ -15,12 +15,12 @@ export default function EarnPage() {
         </h1>
 
         <p className="mt-6 max-w-2xl text-lg text-gray-700">
-          Discover trusted partner opportunities, educational resources, and services available through HangoutsNChill.
+          Explore selected third-party services, learning resources and partner opportunities. Each provider sets its own prices, eligibility rules, availability and terms.
         </p>
 
         <section className="mt-10">
           <h2 className="text-2xl font-bold">
-            Trading & Financial Education
+            Partner opportunities
           </h2>
 
           <div className="mt-6 grid gap-6 md:grid-cols-2">
@@ -50,6 +50,16 @@ export default function EarnPage() {
               </article>
             ))}
           </div>
+        </section>
+
+        <section className="mt-10 rounded-2xl border border-amber-200 bg-amber-50 p-6">
+          <h2 className="text-xl font-bold">Partner and affiliate disclosure</h2>
+          <p className="mt-3 leading-7 text-gray-700">
+            Some links on this page are referral or affiliate links. HnC may receive compensation
+            when visitors complete eligible actions through those links. This does not guarantee
+            earnings, discounts, investment returns or any particular result. Review each provider's
+            terms and make independent decisions before using a service.
+          </p>
         </section>
       </div>
     </main>
