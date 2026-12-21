@@ -51,10 +51,8 @@ const features = [
   { label: "Community", href: "/community" },
   { label: "Creators", href: "/creators" },
   { label: "Events", href: "/events" },
-  { label: "Tools", href: "/tools" },
   { label: "Earn", href: "/earn" },
   { label: "Invest", href: "/invest" },
-  { label: "Digital Products", href: "/products" },
   { label: "Business Opportunities", href: "/earn" },
   { label: "📱 iPhone 18 Hub", href: "/iphone18" },
 ];
@@ -111,13 +109,6 @@ export default function Home() {
               className="transition hover:text-emerald-400"
             >
               Events
-            </Link>
-
-            <Link
-              href="/tools"
-              className="transition hover:text-emerald-400"
-            >
-              Tools
             </Link>
 
             <Link href="/earn" className="transition hover:text-emerald-400">
@@ -507,10 +498,6 @@ export default function Home() {
                 Events
               </Link>
 
-              <Link href="/tools" className="hover:text-emerald-400">
-                Tools
-              </Link>
-
               <Link href="/earn" className="hover:text-emerald-400">
                 Earn
               </Link>
@@ -529,6 +516,10 @@ export default function Home() {
               >
                 E-Affidavit
               </Link>
+
+              <Link href="/about" className="hover:text-emerald-400">About</Link>
+
+              <Link href="/contact" className="hover:text-emerald-400">Contact</Link>
 
               <Link
                 href="/privacy"
