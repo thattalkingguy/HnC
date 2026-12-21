@@ -178,72 +178,41 @@ export default function InvestPage() {
         </div>
       </section>
 
-      {/* DANGOTE IPO */}
+      {/* DANGOTE REFINERY LISTING */}
       <section className="border-y border-white/10 bg-slate-900/60">
         <div className="mx-auto max-w-6xl px-6 py-16 lg:px-8">
           <div className="max-w-3xl">
             <p className="text-sm font-semibold uppercase tracking-wider text-amber-400">
               HnC Investment Education
             </p>
-
             <h2 className="mt-3 text-3xl font-bold sm:text-4xl">
-              Dangote Refinery IPO
+              Dangote Petroleum Refinery: IPO closed
             </h2>
-
             <p className="mt-4 leading-7 text-slate-300">
-              Learn about the current Dangote Petroleum Refinery public offer,
-              understand the subscription process, and review the official
-              information before making an investment decision.
+              The public offer closed on 27 October 2026. The shares were admitted to the
+              Nigerian Exchange on 1 December 2026 under the trading symbol DANGREF. This page
+              is for general information only; it is not an invitation to apply for the closed offer.
             </p>
           </div>
-
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
-              <p className="text-sm text-slate-400">Offer price</p>
-              <p className="mt-2 text-3xl font-bold">₦525</p>
-              <p className="mt-1 text-sm text-slate-500">per share</p>
-            </div>
-
-            <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
-              <p className="text-sm text-slate-400">Minimum</p>
-              <p className="mt-2 text-3xl font-bold">10</p>
-              <p className="mt-1 text-sm text-slate-500">shares</p>
-            </div>
-
-            <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
-              <p className="text-sm text-slate-400">Minimum value</p>
-              <p className="mt-2 text-3xl font-bold">₦5,250</p>
-              <p className="mt-1 text-sm text-slate-500">before applicable fees</p>
-            </div>
-
-            <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
-              <p className="text-sm text-slate-400">Offer closes</p>
-              <p className="mt-2 text-3xl font-bold">13 Oct</p>
-              <p className="mt-1 text-sm text-slate-500">2026</p>
-            </div>
-          </div>
-
           <div className="mt-8 rounded-2xl border border-amber-400/20 bg-amber-400/10 p-6">
-            <h3 className="font-semibold text-amber-300">
-              Important
-            </h3>
-
+            <h3 className="font-semibold text-amber-300">Important update</h3>
             <p className="mt-2 text-sm leading-6 text-slate-300">
-              The Dangote Refinery IPO is an investment opportunity, not a
-              guaranteed return. Share prices can rise or fall, and
-              subscription does not guarantee a particular investment outcome.
-              Read the official offer documents and use approved subscription
-              channels before investing.
+              Do not send money to anyone claiming to accept new subscriptions for this IPO.
+              For allotment, refunds and application updates, contact the bank, app or broker
+              through which you originally applied. Always use official company and exchange
+              announcements for current information.
             </p>
-
-            <a
-              href="https://ipo.dangote.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-4 inline-block font-semibold text-amber-300 underline underline-offset-4 hover:text-amber-200"
-            >
-              View official Dangote IPO information →
-            </a>
+            <div className="mt-5 flex flex-wrap gap-5">
+              <a href="https://ipo.dangote.com/" target="_blank" rel="noopener noreferrer"
+                 className="font-semibold text-amber-300 underline underline-offset-4">
+                Official Dangote IPO updates →
+              </a>
+              <a href="https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/Market%20Bulletin%20-%20Listing%20of%20Dangote%20Petroleum%20Refinery%20Petrochemicals%20FZE%20on%20NGX.pdf"
+                 target="_blank" rel="noopener noreferrer"
+                 className="font-semibold text-amber-300 underline underline-offset-4">
+                NGX listing bulletin →
+              </a>
+            </div>
           </div>
         </div>
       </section>
