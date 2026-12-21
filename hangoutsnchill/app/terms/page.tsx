@@ -23,7 +23,7 @@ export default function TermsPage() {
           </h1>
 
           <p className="mt-3 text-sm text-gray-500">
-            Last updated: October 8, 2026
+            Last updated: December 21, 2026
           </p>
         </div>
 
@@ -268,9 +268,8 @@ export default function TermsPage() {
             </h2>
 
             <p className="mt-3">
-              If you have questions about these Terms or HnC services, please
-              contact HangoutsNChill through the contact information provided
-              on the HnC website.
+              If you have questions about these Terms or HnC services, email
+              hangoutsnchill@gmail.com.
             </p>
           </section>
         </div>
@@ -279,6 +278,14 @@ export default function TermsPage() {
           <div className="flex flex-wrap gap-4">
             <Link href="/" className="hover:text-black">
               Home
+            </Link>
+
+            <Link href="/about" className="hover:text-black">
+              About
+            </Link>
+
+            <Link href="/contact" className="hover:text-black">
+              Contact
             </Link>
 
             <Link href="/privacy" className="hover:text-black">
