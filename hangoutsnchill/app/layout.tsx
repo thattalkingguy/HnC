@@ -8,7 +8,8 @@ import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
   title: "HangoutsNChill",
-  description: "Learn. Connect. Earn.",
+  description:
+    "Discover products and services, practical learning resources, events and partner opportunities. Connect with people and businesses through the HangoutsNChill digital ecosystem.",
   other: {
     "impact-site-verification":
       "20db545d-ba58-4306-bcfc-bf173745b8af",
