@@ -1,3 +1,5 @@
+export const metadata = { title: "Learn About Deriv | HnC Earn", description: "Learn about Deriv trading platforms and online trading risks, and review provider information before deciding whether the service is suitable." };
+
 ﻿const DERIV_AFFILIATE_URL =
   "https://track.deriv.com/_H2OBoLjntcP1hit6RV3zsGNd7ZgqdRLk/1/";
 
