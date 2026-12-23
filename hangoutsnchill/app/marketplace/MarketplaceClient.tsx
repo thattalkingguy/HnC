@@ -83,7 +83,7 @@ export default function MarketplacePage() {
   }
 
   return (
-    <main className="min-h-screen bg-[#F7F1E3] px-5 py-10 text-slate-900 sm:px-8">
+    <div className="min-h-screen bg-[#F7F1E3] px-5 py-10 text-slate-900 sm:px-8">
       <div className="mx-auto max-w-7xl">
         {loadError ? (
           <section
