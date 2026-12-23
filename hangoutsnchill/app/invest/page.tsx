@@ -2,6 +2,9 @@
 
 import { useState } from "react";
 
+export const metadata = { title: "HnC Investment Hub | Learn Before You Invest", description: "Explore investment education, platform information and published market updates through HangoutsNChill. Understand the risks before making financial decisions." };
+
+
 const ANDROID_LINK =
   "https://play.google.com/store/apps/details?id=com.invest.bamboo&referrer=hnc9oclock";
 
