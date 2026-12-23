@@ -53,10 +53,14 @@ export default function SignupPage() {
         return;
       }
 
+      const confirmationUrl = new URL("/auth/confirm", window.location.origin);
+      if (product) confirmationUrl.searchParams.set("product", product);
+
       const { data, error } = await supabase.auth.signUp({
         email: cleanEmail,
         password,
         options: {
+          emailRedirectTo: confirmationUrl.toString(),
           data: {
             full_name: cleanName,
           },
