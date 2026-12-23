@@ -1,5 +1,8 @@
 import Link from "next/link";
 
+export const metadata = { title: "E-Affidavit Service | HangoutsNChill", description: "Learn about the HangoutsNChill e-affidavit facilitation service, its process and the information required before proceeding." };
+
+
 export default function EAffidavitPage() {
   return (
     <main className="min-h-screen bg-slate-950 text-white">

@@ -1,6 +1,10 @@
 import Link from "next/link";
+
 import { learningCourses } from "@/app/lib/learningCourses";
 import { learningPartners } from "@/app/lib/learningPartners";
+
+export const metadata = { title: "HnC Academy | Practical Learning Resources", description: "Explore learning pathways, practical study guidance and independent course catalogues through HangoutsNChill Academy." };
+
 
 const plannedCourses = [
   {

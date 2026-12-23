@@ -1,4 +1,7 @@
-﻿import { affiliatePartners } from "@/app/lib/affiliatePartners";
+import { affiliatePartners } from "@/app/lib/affiliatePartners";
+
+export const metadata = { title: "HnC Earn | Partner & Affiliate Opportunities", description: "Explore selected partner and referral opportunities through HangoutsNChill, with clear information about eligibility, terms and risks." };
+
 
 export default function EarnPage() {
   const partners = affiliatePartners.filter((partner) => partner.active);

@@ -1,5 +1,8 @@
 import Link from "next/link";
 
+export const metadata = { title: "HnC iPhone 18 Hub | Deals & Partner Campaigns", description: "Explore iPhone-related product information, partner campaigns and shopping opportunities featured by HangoutsNChill." };
+
+
 const quickLinks = [
   { label: "🎁 Win an iPhone", href: "#giveaways" },
   { label: "📱 Shop iPhone", href: "#shop" },

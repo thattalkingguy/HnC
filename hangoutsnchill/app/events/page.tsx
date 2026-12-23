@@ -1,5 +1,9 @@
 import Link from "next/link";
+
 import { createClient } from "@supabase/supabase-js";
+
+export const metadata = { title: "HnC Events | Discover Events & Experiences", description: "Discover event information, featured experiences and event-publishing opportunities through HangoutsNChill." };
+
 
 export const dynamic = "force-dynamic";
 
