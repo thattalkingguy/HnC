@@ -51,6 +51,7 @@ const features = [
   { label: "Community", href: "/community" },
   { label: "Creators", href: "/creators" },
   { label: "Events", href: "/events" },
+  { label: "Guides & Resources", href: "/resources" },
   { label: "Earn", href: "/earn" },
   { label: "Invest", href: "/invest" },
   { label: "Business Opportunities", href: "/earn" },
@@ -113,6 +114,10 @@ export default function Home() {
 
             <Link href="/earn" className="transition hover:text-emerald-400">
               Earn
+            </Link>
+
+            <Link href="/resources" className="transition hover:text-emerald-400">
+              Guides
             </Link>
 
             <Link
@@ -496,6 +501,10 @@ export default function Home() {
 
               <Link href="/events" className="hover:text-emerald-400">
                 Events
+              </Link>
+
+              <Link href="/resources" className="hover:text-emerald-400">
+                Guides & Resources
               </Link>
 
               <Link href="/earn" className="hover:text-emerald-400">
