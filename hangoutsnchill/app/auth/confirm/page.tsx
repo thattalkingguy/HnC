@@ -2,23 +2,24 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 
 type ConfirmationState = "checking" | "success" | "error";
 
 export default function ConfirmEmailPage() {
-  const searchParams = useSearchParams();
+  const [product, setProduct] = useState<string | null>(null);
   const [state, setState] = useState<ConfirmationState>("checking");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("We're securely confirming your email address.");
 
-  const product = searchParams.get("product");
   const dashboardUrl = product
     ? `/dashboard?product=${encodeURIComponent(product)}`
     : "/dashboard";
 
   useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    setProduct(params.get("product"));
+
     let active = true;
     let completed = false;
 
