@@ -7,6 +7,8 @@ import { WishlistProvider } from "@/context/WishlistContext";
 import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://hangoutsnchill.online"),
+  alternates: { canonical: "/" },
   title: "HangoutsNChill",
   description:
     "Discover products and services, practical learning resources, events and partner opportunities. Connect with people and businesses through the HangoutsNChill digital ecosystem.",
