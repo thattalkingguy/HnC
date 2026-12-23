@@ -1,4 +1,9 @@
 import MarketplaceClient from "./MarketplaceClient";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/marketplace" },
+};
 
 export default function MarketplacePage() {
   return (
