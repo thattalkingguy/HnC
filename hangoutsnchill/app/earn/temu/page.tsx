@@ -1,3 +1,4 @@
+
 export const metadata = { title: "Explore Temu Deals | HnC Earn", description: "Explore Temu shopping promotions through HangoutsNChill and review current offer terms directly with the provider." };
 
 export default function TemuEarnPage() {
