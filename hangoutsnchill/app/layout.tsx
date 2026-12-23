@@ -5,8 +5,10 @@ import Script from "next/script";
 
 import { WishlistProvider } from "@/context/WishlistContext";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://hangoutsnchill.online"),
   title: "HangoutsNChill",
   description:
     "Discover products and services, practical learning resources, events and partner opportunities. Connect with people and businesses through the HangoutsNChill digital ecosystem.",
@@ -35,6 +37,7 @@ export default function RootLayout({
         <WishlistProvider>
           <Navbar />
           {children}
+          <Footer />
         </WishlistProvider>
       </body>
     </html>

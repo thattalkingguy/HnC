@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
+  alternates: { canonical: "/terms" },
   title: "Terms of Service | HangoutsNChill",
   description:
     "Terms of Service governing the use of the HangoutsNChill website, services, creator tools, events, marketplace, and community features.",

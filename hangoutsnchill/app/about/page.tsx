@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
+  alternates: { canonical: "/about" },
   title: "About HangoutsNChill",
   description:
     "Learn about HangoutsNChill, a digital ecosystem for people, ideas and opportunities.",

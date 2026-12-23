@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
+  alternates: { canonical: "/privacy" },
   title: "Privacy Policy | HangoutsNChill",
   description:
     "Privacy Policy for HangoutsNChill and its website, services, creator tools, events, marketplace, and connected platforms.",

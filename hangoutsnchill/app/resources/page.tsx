@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
+  alternates: { canonical: "/resources" },
   title: "HnC Guides & Resources | HangoutsNChill",
   description:
     "Practical guides for buying and selling through online marketplaces, evaluating partner opportunities and planning event experiences.",

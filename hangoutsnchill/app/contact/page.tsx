@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact HangoutsNChill",
   description: "Contact the HangoutsNChill team for support, feedback and enquiries.",
 };
