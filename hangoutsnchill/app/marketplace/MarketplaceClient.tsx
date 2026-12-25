@@ -1,12 +1,18 @@
+
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 import { supabase } from "@/lib/supabase";
 import type { Product } from "@/lib/product";
 
 import ProductCard from "@/components/marketplace/ProductCard";
 import Loader from "@/components/ui/Loader";
+
+type Props = {
+  initialProducts: Product[];
+  initialLoadError: boolean;
+};
 
 type CartItem = {
   id: number;
@@ -18,14 +24,13 @@ type CartItem = {
   currency: string;
 };
 
-export default function MarketplacePage() {
-  const [products, setProducts] = useState<Product[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [loadError, setLoadError] = useState(false);
-
-  useEffect(() => {
-    loadProducts();
-  }, []);
+export default function MarketplaceClient({
+  initialProducts,
+  initialLoadError,
+}: Props) {
+  const [products, setProducts] = useState<Product[]>(initialProducts);
+  const [loading, setLoading] = useState(false);
+  const [loadError, setLoadError] = useState(initialLoadError);
 
   async function loadProducts() {
     setLoading(true);
@@ -34,6 +39,7 @@ export default function MarketplacePage() {
     const { data, error } = await supabase
       .from("products")
       .select("*")
+      .eq("status", "published")
       .order("created_at", { ascending: false });
 
     if (error) {
