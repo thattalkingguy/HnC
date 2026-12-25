@@ -1,9 +1,12 @@
-import Link from "next/link";
 
+import Link from "next/link";
 import { createClient } from "@supabase/supabase-js";
 
-export const metadata = { title: "HnC Events | Discover Events & Experiences", description: "Discover event information, featured experiences and event-publishing opportunities through HangoutsNChill." };
-
+export const metadata = {
+  title: "HnC Events | Discover Events & Experiences",
+  description:
+    "Discover event information, featured experiences and event-publishing opportunities through HangoutsNChill.",
+};
 
 export const dynamic = "force-dynamic";
 
@@ -63,11 +66,9 @@ function VideoSnippet({
       <div className="flex aspect-video items-center justify-center rounded-2xl border border-dashed border-white/15 bg-white/[0.03]">
         <div className="text-center">
           <div className="text-3xl">🎬</div>
-
           <p className="mt-3 text-xs font-semibold uppercase tracking-[0.25em] text-white/35">
             {label}
           </p>
-
           <p className="mt-2 text-xs text-white/25">
             Video coming soon
           </p>
@@ -95,7 +96,6 @@ function VideoSnippet({
           <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-white/60">
             HnC Events
           </p>
-
           <p className="mt-1 text-sm font-bold text-white">
             {label}
           </p>
@@ -233,6 +233,8 @@ export default async function EventsPage() {
       supabaseAnonKey
     );
 
+    const now = new Date().toISOString();
+
     const { data } = await supabase
       .from("events")
       .select(`
@@ -255,6 +257,7 @@ export default async function EventsPage() {
         after_youtube_url
       `)
       .in("status", ["published", "sold_out"])
+      .gte("event_date", now)
       .order("event_date", { ascending: true });
 
     events = data ?? [];
@@ -293,7 +296,6 @@ export default async function EventsPage() {
 
   return (
     <main className="min-h-screen bg-black text-white">
-      {/* HERO */}
       <section className="relative overflow-hidden border-b border-white/10">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.14),transparent_35%),radial-gradient(circle_at_bottom_left,rgba(255,255,255,0.08),transparent_35%)]" />
 
@@ -316,7 +318,6 @@ export default async function EventsPage() {
           {featuredEvent ? (
             <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] shadow-2xl">
               <div className="grid lg:grid-cols-2">
-                {/* POSTER */}
                 <div className="relative flex min-h-[420px] items-center justify-center bg-black p-4 md:min-h-[560px] md:p-8">
                   {featuredEvent.hero_image_url ? (
                     <img
@@ -333,7 +334,6 @@ export default async function EventsPage() {
                   )}
                 </div>
 
-                {/* EVENT INFORMATION + VIDEO */}
                 <div className="flex flex-col justify-center p-8 md:p-12">
                   <div className="mb-4 inline-flex w-fit rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-white/60">
                     {featuredEvent.status === "sold_out"
@@ -366,7 +366,6 @@ export default async function EventsPage() {
                     )}
                   </div>
 
-                  {/* BEFORE EVENT VIDEO */}
                   <div className="mt-8">
                     <VideoSnippet
                       videoUrl={featuredEvent.before_video_url}
@@ -406,7 +405,7 @@ export default async function EventsPage() {
               </h2>
 
               <p className="mx-auto mt-4 max-w-2xl leading-7 text-white/60">
-                There are no public event listings available right now.
+                There are no upcoming public event listings available right now.
                 We are preparing this space for event announcements,
                 useful event details and ticket links. Check back as
                 organisers publish events; we will only display listings
@@ -433,7 +432,6 @@ export default async function EventsPage() {
         </div>
       </section>
 
-      {/* FEATURED EVENT MEDIA */}
       {featuredEvent && (
         <section className="border-b border-white/10">
           <div className="mx-auto max-w-7xl px-6 py-16 md:px-10">
@@ -469,7 +467,6 @@ export default async function EventsPage() {
         </section>
       )}
 
-      {/* COMMUNITY GALLERY */}
       {featuredEvent && (
         <section className="border-b border-white/10">
           <div className="mx-auto max-w-7xl px-6 py-16 md:px-10">
@@ -532,7 +529,6 @@ export default async function EventsPage() {
         </section>
       )}
 
-      {/* UPCOMING EVENTS */}
       <section className="mx-auto max-w-7xl px-6 py-16 md:px-10">
         <div className="mb-10">
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-white/40">
@@ -555,13 +551,15 @@ export default async function EventsPage() {
             <h3 className="text-xl font-bold text-white">
               What you can find on HnC Events
             </h3>
+
             <p className="mt-3 max-w-3xl text-sm leading-7 text-white/55">
-              HnC Events is being built to help people discover live
-              experiences and help organisers present their events in one
-              place. Event pages can bring together the announcement,
-              date, venue information, approved media and ticket details
-              where those details are provided by the organiser.
+              HnC Events helps people discover live experiences and helps
+              organisers present their events in one place. Event pages
+              can bring together announcements, dates, venue information,
+              approved media and ticket details where those details are
+              provided by the organiser.
             </p>
+
             <div className="mt-6 grid gap-5 md:grid-cols-3">
               <div className="rounded-xl border border-white/10 p-5">
                 <h4 className="font-semibold text-white">For attendees</h4>
@@ -571,6 +569,7 @@ export default async function EventsPage() {
                   with the organiser before making payment.
                 </p>
               </div>
+
               <div className="rounded-xl border border-white/10 p-5">
                 <h4 className="font-semibold text-white">For organisers</h4>
                 <p className="mt-2 text-sm leading-6 text-white/50">
@@ -579,6 +578,7 @@ export default async function EventsPage() {
                   artwork so visitors can make informed plans.
                 </p>
               </div>
+
               <div className="rounded-xl border border-white/10 p-5">
                 <h4 className="font-semibold text-white">Before you book</h4>
                 <p className="mt-2 text-sm leading-6 text-white/50">
@@ -588,18 +588,19 @@ export default async function EventsPage() {
                 </p>
               </div>
             </div>
+
             {!featuredEvent && (
               <p className="mt-6 text-xs leading-5 text-white/35">
-                No event is being advertised in this directory at the
-                moment. HnC does not imply that tickets are on sale until
-                an event listing provides a confirmed ticket option.
+                No upcoming event is being advertised in this directory
+                at the moment. HnC does not imply that tickets are on
+                sale until an event listing provides a confirmed ticket
+                option.
               </p>
             )}
           </div>
         )}
       </section>
 
-      {/* EVENT PLANNERS */}
       <section className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-6 py-16 md:px-10">
           <div className="rounded-3xl bg-white p-8 text-black md:p-12">
