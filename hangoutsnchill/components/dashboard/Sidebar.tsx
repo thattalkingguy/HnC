@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -10,7 +11,7 @@ export default function Sidebar() {
     { icon: "🏠", name: "Dashboard", href: "/dashboard" },
     { icon: "🛍", name: "Marketplace", href: "/marketplace" },
     { icon: "➕", name: "Add Product", href: "/marketplace/add-product" },
-    { icon: "📦", name: "My Products", href: "/dashboard" },
+    { icon: "📦", name: "My Products", href: "/marketplace/my-products" },
     { icon: "🛒", name: "My Orders", href: "/orders" },
     { icon: "📥", name: "Orders Received", href: "/seller/orders" },
     { icon: "💰", name: "Wallet", href: "/wallet" },
